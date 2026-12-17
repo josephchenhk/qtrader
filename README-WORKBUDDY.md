@@ -73,7 +73,7 @@ Then:
 
 > Use futu connector to prepare the data for backtesting. Write a simple strategy based on MACD and RSI, and backtest its performance on 700 HK for the past 2 years.
 
-What the engine actually is (from the local tree at `/Users/joseph/Dropbox/code/atabet-trader`, v1.1.4):
+What the engine actually is (atabet-trader v1.1.4):
 
 - **One strategy codebase** for backtest, paper, and live: swap the gateway, keep `BaseStrategy.on_bar`.
 - **CSV-on-disk backtest only.** `DATA_PATH["kline"]` is the parent of `K_1M` / `K_1D`, not the symbol folder.
